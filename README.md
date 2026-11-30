@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Alper</h1>
 <h3 align="center">Backend & frontend developer with a bug hunter's mindset</h3>
+<p align="center">🌐 <a href="https://lprvy.github.io">lprvy.github.io</a> — portfolio</p>
 
 ## 🧑‍💻 About Me
 
