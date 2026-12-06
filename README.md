@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Alper</h1>
-<h3 align="center">Backend & frontend developer with a bug hunter's mindset</h3>
-<p align="center">🌐 <a href="https://lprvy.github.io">lprvy.github.io</a> — portfolio</p>
+<a href="https://lprvy.github.io"><img src="assets/hero.png" alt="Hi, I'm Alper: developer and bug hunter. Build it, break it, report it, fix it." width="100%"></a>
+
+<p align="center">🌐 <a href="https://lprvy.github.io"><b>lprvy.github.io</b></a> — portfolio</p>
 
 ## 🧑‍💻 About Me
 
@@ -18,16 +18,33 @@
 - **Testing & QA:** Playwright · Jest · Postman
 - **Tools:** Git / GitHub · Docker
 
-## 🚀 Projects
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/lprvy/bugboard"><img src="assets/bugboard.png" alt="bugboard: full-stack bug tracker"></a></td>
+    <td width="50%"><a href="https://github.com/lprvy/qa-playground"><img src="assets/qa-playground.png" alt="qa-playground: Playwright test automation report"></a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/lprvy/bugboard">bugboard</a></b> · Full-stack bug tracker with a tested REST API and CI</td>
+    <td><b><a href="https://github.com/lprvy/qa-playground">qa-playground</a></b> · UI + API test automation with page objects, bug reports and nightly CI</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/lprvy/expense-journal"><img src="assets/expense-journal.png" alt="expense-journal: mobile income and expense tracker"></a></td>
+    <td><a href="https://github.com/lprvy/fitness-tracker"><img src="assets/fitness-tracker.png" alt="fitness-tracker: mobile training and nutrition tracker"></a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/lprvy/expense-journal">expense-journal</a></b> · Notebook-style daily income & expense tracker (TR/EN)</td>
+    <td><b><a href="https://github.com/lprvy/fitness-tracker">fitness-tracker</a></b> · 12-week training, nutrition macros, grocery budget & pantry (TR/EN)</td>
+  </tr>
+</table>
+
+### More projects
 
 | Project | What it is | Built with |
 |---------|------------|------------|
-| [**bugboard**](https://github.com/lprvy/bugboard) | Full-stack bug tracker with a tested REST API and CI | Next.js · Express · PostgreSQL · Jest · Docker |
-| [**qa-playground**](https://github.com/lprvy/qa-playground) | UI + API test automation with page objects, written bug reports and nightly CI | Playwright · TypeScript |
 | [**ai-bug-reporter**](https://github.com/lprvy/ai-bug-reporter) | Turns messy bug notes into structured, reproducible bug reports (offline rules or Claude) | Python · Pydantic |
 | [**logsleuth**](https://github.com/lprvy/logsleuth) | Fast CLI that groups, counts and ranks the problems in your log files | Rust |
-| [**expense-journal**](https://github.com/lprvy/expense-journal) | Notebook-style daily income & expense tracker (TR/EN) | React Native · Expo · TypeScript |
-| [**fitness-tracker**](https://github.com/lprvy/fitness-tracker) | 12-week training, nutrition macros, grocery budget & pantry tracker (TR/EN) | React Native · Expo · Zustand |
 | [**brotato-cheat-helper**](https://github.com/lprvy/brotato-cheat-helper) | Local Brotato mod with hotkeys and a one-click Windows installer | GDScript · Batch |
 
 ## 🐞 How I Work
